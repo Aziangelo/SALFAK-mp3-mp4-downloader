@@ -1,0 +1,18 @@
+SETUP GUIDE:
+
+1. download python. python-3.14.2-amd64.exe
+2. Run setup.bat just double click or run in cmd (explorer)
+3. After finished all files and necessary programs.
+4. Run run-me.bat
+
+--- do not run downloadmp3.py or downloadmp4.py
+
+
+YT-DLP is a tool that lets you download MP3 and MP4 files across all platforms—not just YouTube, but also Facebook, Instagram, and more.
+
+This version is an easy-command setup that I made by studying how YT-DLP works. Because of that, some options are limited, like manual quality selection, audio bitrate control, and extra customizations.
+
+Don’t worry though—it’s configured to automatically choose 1080p for video and 128 kbps for audio, or the best quality available if those aren’t possible.
+
+— AziAngelo
+
